@@ -15,10 +15,10 @@ Participe da Maratona Hacker NINJA - um espaço para diálogo político e tecnol
 ✨ Quer participar da Maratona? Cadastre-se: http://bit.ly/2yZkCkc
 
 **Serviço**
-Data: 15 a 18 de novembro 
-Cidade: Rio de janeiro 
-Local: em breve será divulgado
-GitHub: https://github.com/midianinja/AppNinja
+* Data: 15 a 18 de novembro 
+* Cidade: Rio de janeiro 
+* Local: em breve será divulgado
+* GitHub: https://github.com/midianinja/AppNinja
 
 ## Programação
 *Esta é uma proposta de roteiro de programação, aberto para colaboração, ideias e sugestões! A Maratona é nossa! Juntos podemos mudar tudo! <3
