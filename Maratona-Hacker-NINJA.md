@@ -66,8 +66,9 @@ Cadastre-se para participar: http://bit.ly/2yZkCkc
 O Google Form será removido após o término das inscrições e salvo as informações em um local seguro; 
 Você receberá um e-mail de confirmação de sua participação na Maratona em breve! 
 
-## Alimentação
+## Alimentação e Hospedagem
 As alimentações estão inclusas na atividade e serão realizadas no local da Maratona.
+Hospedagem a cargo da organização para quem é de fora do Rio de Janeiro.
 
 ## Código de Conduta
 A organização da Maratona Hacker NINJA se compromete a promover um ambiente livre de assédio para todas as pessoas. Não será tolerada qualquer forma de assédio ou intimidação durante todo o evento. Por assédio entende-se comentários ofensivos, verbais ou eletrônicos, relacionados a características ou escolhas pessoais, origem racial, gênero, bem como comentários ou imagens sexuais, racistas, homofóbicas, transfóbicas ou discriminatórias de qualquer natureza em espaços públicos ou digitais, intimidação deliberada, bullying, perseguição, fotografias ou gravações que gerem embaraço. Se você for assediado(a) ou perceber que alguém está sendo assediado(a) , por favor entre em contato com a organização para que medidas cabíveis sejam tomadas.
