@@ -1,1 +1,1 @@
-Welcome to the AppNinja wiki!
+Inserir texto e imagem Ninja!
