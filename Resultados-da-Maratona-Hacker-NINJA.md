@@ -1,3 +1,4 @@
+
 De 2013 para cá muito falamos do desenvolvimento de um Aplicativo NINJA. Em maior ou menor escala de discussão, ele sempre esteve presente e, neste momento, conquistou nosso imaginário e desejo! Além disso, mais de 10 mil pessoas responderam ao nosso chamado para serem resistência dentro de seus territórios e se tornarem NINJAS! 
 
 Durante o Congresso Fde & NINJA 2018, realizamos a Oficina de Desing Thinking do App NINJA, que recebeu mais de 20 pessoas e, durante 3 horas de trabalho, criamos diferentes funcionalidades, públicos e usabilidade do mesmo. 
@@ -16,4 +17,6 @@ Entre todos os desafios colocados para esta Maratona, **destaca-se**:
 
 O resultado desta Maratona se concretizou em um MVP para login e cadastro das pessoas que possuem o interesse de Ser NINJA e, para aqueles que já realizaram o cadastro - Somos Resistência. Seja NINA! - a possibilidade de fazer o login e atualizar ou validar as informações já existentes no mesmo.
 
-Confira a apresentação com alguns pontos que foram debatidos durante a Maratona! 
+Confira a apresentação com alguns pontos que foram debatidos durante a Maratona: 
+
+https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5165721424084707342.jpg
