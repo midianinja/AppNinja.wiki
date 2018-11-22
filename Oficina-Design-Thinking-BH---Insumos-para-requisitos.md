@@ -1,6 +1,7 @@
 # APLICATIVO NINJA
 
-![image alt text](imgs/image_0.jpg)
+![image alt text](https://github.com/midianinja/AppNinja/blob/master/imgs/wiki/image_0.jpg)
+
 
 Sistematização dos conteúdos criados na Oficina de Desing Thinking, realizada com Luis Felipe Coimbra, durante o Congresso Fora do Eixo & NINJA, de 21 a 24 de junho de 2018 em Santa Luzia (MG). A oficina foi realizada com 4 duplas/trios de trabalho, durante duas horas.
 
