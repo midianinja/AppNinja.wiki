@@ -20,3 +20,14 @@ O resultado desta Maratona se concretizou em um MVP para login e cadastro das pe
 Confira a apresentação com alguns pontos que foram debatidos durante a Maratona: 
 
 ![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5165721424084707342.jpg)
+
+![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5165721424084707343.jpg)
+
+![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5165721424084707344.jpg)
+
+![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5165721424084707345.jpg)
+
+![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5165721424084707346.jpg)
+
+![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5165721424084707347.jpg)
+
