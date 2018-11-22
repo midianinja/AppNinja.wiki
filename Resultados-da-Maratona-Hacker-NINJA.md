@@ -1,3 +1,4 @@
+![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5150079406595745811.jpg)
 
 De 2013 para cá muito falamos do desenvolvimento de um Aplicativo NINJA. Em maior ou menor escala de discussão, ele sempre esteve presente e, neste momento, conquistou nosso imaginário e desejo! Além disso, mais de 10 mil pessoas responderam ao nosso chamado para serem resistência dentro de seus territórios e se tornarem NINJAS! 
 
@@ -14,6 +15,8 @@ Entre todos os desafios colocados para esta Maratona, **destaca-se**:
 - Diálogo e definição sobre tecnologia e linguagem;
 - Documentação do processo para compartilhamento das informações e abertura para colaboração; 
 - Consolidação de uma equipe dedicada ao projeto.
+
+![](https://github.com/midianinja/AppNinja/blob/62bf2fdb57d7ce1b8d1114bbc4e76927df6d2331/imgs/wiki/photo5150095066046507006.jpg)
 
 O resultado desta Maratona se concretizou em um MVP para login e cadastro das pessoas que possuem o interesse de Ser NINJA e, para aqueles que já realizaram o cadastro - Somos Resistência. Seja NINA! - a possibilidade de fazer o login e atualizar ou validar as informações já existentes no mesmo.
 
